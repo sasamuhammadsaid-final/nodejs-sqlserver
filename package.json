@@ -1,0 +1,30 @@
+{
+  "name": "api-sqlserver",
+  "version": "1.0.0",
+  "description": "nodejs connect to microsoft sql server ",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "microsoft",
+    "sql",
+    "server",
+    "2019"
+  ],
+  "author": "Sasa Muhammad Said",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "sequelize": "^6.37.7",
+    "tedious": "^19.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
